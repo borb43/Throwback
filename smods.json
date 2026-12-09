@@ -1,0 +1,11 @@
+{
+ "id": "pure throwback slop",
+ "name": "Throwback",
+ "author": ["Eris"],
+ "description": "Mod that opens the game when it closes",
+ "prefix": "shit piss balls",
+ "main_file": "main.lua",
+ "priority": 0,
+ "version": "1.0.0",
+ "dependencies": ["Steamodded"]
+}

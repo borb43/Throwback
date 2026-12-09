@@ -1,0 +1,1 @@
+G.FUNCS.quit = SMODS.restart_game
