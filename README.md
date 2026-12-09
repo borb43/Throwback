@@ -1,0 +1,1 @@
+Closes the game when it opens. Need i say more
