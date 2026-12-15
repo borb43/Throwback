@@ -9,7 +9,28 @@ target = "main.lua"
 pattern = "return a or 0"
 position = "at"
 payload = '''
-SMODS.restart_game()
+if SMODS and SMODS.restart_game then
+    SMODS.restart_game()
+else
+    if ((G or {}).SOUND_MANAGER or {}).channel then
+        G.SOUND_MANAGER.channel:push({
+            type = "kill",
+        })
+    end
+    if ((G or {}).SAVE_MANAGER or {}).channel then
+        G.SAVE_MANAGER.channel:push({
+            type = "kill",
+        })
+    end
+    if ((G or {}).HTTP_MANAGER or {}).channel then
+        G.HTTP_MANAGER.channel:push({
+            type = "kill",
+        })
+    end
+
+    assert(require"lovely".reload_patches())
+    love.event.quit("restart")
+end
 return "restart"
 '''
 match_indent = true
