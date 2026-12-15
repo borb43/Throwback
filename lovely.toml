@@ -1,0 +1,15 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 2
+
+[[patches]]
+[patches.pattern]
+target = "main.lua"
+pattern = "return a or 0"
+position = "at"
+payload = '''
+SMODS.restart_game()
+return "restart"
+'''
+match_indent = true

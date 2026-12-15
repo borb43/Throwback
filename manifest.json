@@ -3,5 +3,5 @@
     "version_number": "1.0.0",
     "website_url": "https://github.com/borb43/Throwback",
     "description": "Mod that opens the game when it closes",
-    "dependencies": [ "Steamodded-Steamodded-26.1002.0" ]
+    "dependencies": [ "Thunderstore-lovely-0.10.0" ]
 }
